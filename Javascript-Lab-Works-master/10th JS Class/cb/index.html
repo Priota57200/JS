@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complete JavaScript Practice</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    h2 { color: #2a77d4; margin-top: 20px; }
+    button, input { margin: 4px 0; display: block; }
+    .slider-container {
+      max-width: 300px;
+      position: relative;
+    }
+    .slider-container img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .slider-container button {
+      position: absolute;
+      top: 40%;
+      background-color: rgba(255,255,255,0.7);
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .slider-container button.left { left: 0; }
+    .slider-container button.right { right: 0; }
+  </style>
+</head>
+<body>
+
+  <h1>🔥 Full JavaScript Practice</h1>
+
+  <h2>1. Alert, Prompt, Confirm</h2>
+  <button onclick="showAlert()">Show Alert</button>
+  <button onclick="showPrompt()">Show Prompt</button>
+  <button onclick="showConfirm()">Show Confirm</button>
+
+  <h2>2. Event Listener</h2>
+  <button id="eventBtn">Click Me (Event Listener)</button>
+  <p id="eventOutput"></p>
+
+  <h2>3. Array Operations</h2>
+  <button onclick="arrayOperations()">Run Array Code</button>
+
+  <h2>4. Object Example</h2>
+  <button onclick="objectExample()">Show Object</button>
+
+  <h2>5. Type Check</h2>
+  <button onclick="typeCheck()">Run Type Check</button>
+
+  <h2>6. String and Number Methods</h2>
+  <button onclick="stringAndNumberMethods()">Run String/Number Methods</button>
+
+  <h2>7. Output in HTML</h2>
+  <button onclick="writeOutput()">Write to HTML</button>
+  <p id="outputPara">Initial text</p>
+
+  <h2>8. querySelector</h2>
+  <p class="para">Text to change using querySelector</p>
+  <button onclick="changeUsingQuery()">Change Text</button>
+
+  <h2>9. Range Slider</h2>
+  <label for="volume">Volume: <span id="volumeValue">50</span></label>
+  <input type="range" id="volume" min="0" max="100" value="50">
+
+  <h2>10. Image Slider</h2>
+  <div class="slider-container">
+    <img id="sliderImage" src="images/img1.jpg" alt="slider image">
+    <button class="left" onclick="prevImage()">⏮️</button>
+    <button class="right" onclick="nextImage()">⏭️</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
